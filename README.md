@@ -1,26 +1,29 @@
 <div align="center">
 
-# Salahudin
+# SALAHUDIN
 
 ### Founder · AI Technology Builder · Software Innovator
 
-[![Profile Views](https://komarev.com/ghpvc/?username=salahudin0439&label=PROFILE+VIEWS&color=0A66C2&style=for-the-badge)](https://github.com/salahudin0439)
-[![GitHub followers](https://img.shields.io/github/followers/salahudin0439?label=FOLLOWERS&logo=github&style=for-the-badge&color=0A66C2)](https://github.com/salahudin0439?tab=followers)
-[![Email](https://img.shields.io/badge/EMAIL-aegiseditorx%40gmail.com-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aegiseditorx@gmail.com)
+[![AEGIS AI Company](https://img.shields.io/badge/AEGIS_AI_COMPANY-FOUNDER-0A66C2?style=for-the-badge&labelColor=0D1117&logoColor=E6EDF3)](https://github.com/salahudin0439)
+[![AEGIS Editor X](https://img.shields.io/badge/AEGIS_EDITOR_X-CREATOR-0A66C2?style=for-the-badge&labelColor=0D1117&logoColor=E6EDF3)](https://github.com/salahudin0439)
 
-**Building AEGIS AI Company · Creating AEGIS Editor X**
+[![Profile Views](https://komarev.com/ghpvc/?username=salahudin0439&label=PROFILE+VIEWS&color=0A66C2&labelColor=0D1117&style=flat-square)](https://github.com/salahudin0439)
+[![GitHub followers](https://img.shields.io/github/followers/salahudin0439?label=FOLLOWERS&logo=github&style=flat-square&color=0A66C2&labelColor=0D1117)](https://github.com/salahudin0439?tab=followers)
+[![Email](https://img.shields.io/badge/EMAIL-aegiseditorx%40gmail.com-0A66C2?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:aegiseditorx@gmail.com)
 
-I build intelligent, secure, and scalable software platforms that turn ambitious ideas into reliable digital products.
+<br>
+
+> **Building intelligent, secure, and scalable software platforms that turn ambitious ideas into reliable digital products.**
 
 </div>
 
 ---
 
-## About
+## Executive Profile
 
-I am a founder and software builder focused on AI-powered development tools, modern web platforms, and next-generation digital experiences.
+I am a founder and software builder focused on **AI-powered development tools**, **modern web platforms**, and **next-generation digital experiences**.
 
-My work is guided by a simple principle:
+My work is guided by a clear operating principle:
 
 > **Build with vision. Engineer with discipline. Advance through innovation.**
 
@@ -39,17 +42,13 @@ I am currently developing **AEGIS Editor X**, a browser-based creation platform 
 
 ---
 
-## Featured Project
+## Featured Initiative
 
 ### AEGIS Editor X
 
 An ambitious browser-based development platform designed to unify powerful creation tools in one ecosystem.
 
-<table>
-  <tr>
-    <td width="50%">
-
-**Core capabilities**
+#### Core Capabilities
 
 - AI-assisted software development
 - Web application and website creation
@@ -57,10 +56,7 @@ An ambitious browser-based development platform designed to unify powerful creat
 - Professional developer tooling
 - Secure and scalable architecture
 
-    </td>
-    <td width="50%">
-
-**Engineering direction**
+#### Engineering Direction
 
 - Modular, extensible platform design
 - Cloud-ready and browser-first experiences
@@ -68,34 +64,47 @@ An ambitious browser-based development platform designed to unify powerful creat
 - Evidence-based testing
 - Continuous improvement
 
-    </td>
-  </tr>
-</table>
-
 ---
 
-## Focus Areas
+## Strategic Focus
 
 | AI & Automation | Software Engineering | Platform & Security |
-| :---: | :---: | :---: |
-| AI Agents | Web Architecture | Cybersecurity |
-| Intelligent Workflows | Developer Tools | Data Protection |
-| Applied AI | Scalable Systems | Secure-by-Design |
+| :--- | :--- | :--- |
+| AI Agents | Web Application Architecture | Cybersecurity |
+| Intelligent Workflows | Developer Tools & Platforms | Data Protection |
+| Applied AI | Scalable Systems | Security by Design |
 
 ---
 
-## Technology
+## Core Expertise
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+![Artificial Intelligence](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-0A66C2?style=for-the-badge&labelColor=0D1117)
+![AI Agents](https://img.shields.io/badge/AI_AGENTS-0A66C2?style=for-the-badge&labelColor=0D1117)
+![Software Engineering](https://img.shields.io/badge/SOFTWARE_ENGINEERING-0A66C2?style=for-the-badge&labelColor=0D1117)
+![Web Architecture](https://img.shields.io/badge/WEB_ARCHITECTURE-0A66C2?style=for-the-badge&labelColor=0D1117)
+![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-0A66C2?style=for-the-badge&labelColor=0D1117)
+![Developer Tools](https://img.shields.io/badge/DEVELOPER_TOOLS-0A66C2?style=for-the-badge&labelColor=0D1117)
+![2D & 3D Development](https://img.shields.io/badge/2D_%26_3D_DEVELOPMENT-0A66C2?style=for-the-badge&labelColor=0D1117)
+![Technology Innovation](https://img.shields.io/badge/TECHNOLOGY_INNOVATION-0A66C2?style=for-the-badge&labelColor=0D1117)
+
+</div>
+
+---
+
+## Technology Stack
+
+<div align="center">
+
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0D1117)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1117)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0D1117)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=0D1117)
+![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0D1117)
+![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0D1117)
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=0D1117)
+![GitHub](https://img.shields.io/badge/GITHUB-E6EDF3?style=for-the-badge&logo=github&logoColor=black&labelColor=0D1117)
 
 </div>
 
@@ -105,8 +114,9 @@ An ambitious browser-based development platform designed to unify powerful creat
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=salahudin0439&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salahudin0439&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=salahudin0439&show_icons=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&icon_color=0A66C2&border_color=30363D&include_all_commits=true&count_private=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=salahudin0439&layout=compact&theme=transparent&title_color=58A6FF&text_color=C9D1D9&border_color=30363D)
 
 </div>
 
@@ -114,12 +124,14 @@ An ambitious browser-based development platform designed to unify powerful creat
 
 ## Engineering Principles
 
-- **Security by design** — protect users and systems from the beginning
-- **Quality over shortcuts** — prioritize durable, maintainable outcomes
-- **Evidence-based testing** — validate behavior and reduce uncertainty
-- **Scalable architecture** — design for growth without unnecessary complexity
-- **Continuous improvement** — learn, measure, and refine
-- **Responsible innovation** — build technology with long-term impact in mind
+| Principle | Standard |
+| :--- | :--- |
+| **Security by design** | Protect users and systems from the beginning |
+| **Quality over shortcuts** | Prioritize durable, maintainable outcomes |
+| **Evidence-based testing** | Validate behavior and reduce uncertainty |
+| **Scalable architecture** | Design for growth without unnecessary complexity |
+| **Continuous improvement** | Learn, measure, and refine |
+| **Responsible innovation** | Build technology with long-term impact in mind |
 
 ---
 
@@ -127,8 +139,8 @@ An ambitious browser-based development platform designed to unify powerful creat
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-salahudin0439-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salahudin0439)
-[![Email](https://img.shields.io/badge/EMAIL-aegiseditorx%40gmail.com-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aegiseditorx@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-salahudin0439-0A66C2?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/salahudin0439)
+[![Email](https://img.shields.io/badge/EMAIL-aegiseditorx%40gmail.com-0A66C2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:aegiseditorx@gmail.com)
 
 **Open to meaningful collaboration around AI, developer tools, and ambitious software products.**
 
